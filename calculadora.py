@@ -21,7 +21,7 @@ elif s== '*':
  print (n1 * n2)
 
 elif s== "/":
-     if == 0:
+     if n2== 0:
        print('Não é possível dividir por zero')
      else:
         print (n1/n2)
